@@ -88,4 +88,4 @@ ORDER BY Yr, Mo;
 
 ## 👤 About Me
 **Devender** — Aspiring Data Analyst | SQL · Python · Power BI
-📧 your.email@example.com · 🔗 [LinkedIn](#)
+📧 [devenderpr73@gmail.com](mailto:devenderpr73@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/devenderkumar7)
