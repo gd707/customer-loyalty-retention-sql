@@ -73,8 +73,9 @@ ORDER BY Yr, Mo;
 3. Recognise the top redeemer at each location to build local loyalty.
 
 ## ▶️ How to Run
-1. Create a MySQL 8.0+ database and load `Customer.csv`, `Product.csv`, `Transactions.csv`.
-2. Convert `order_time` from DD-MM-YYYY text to DATE: `STR_TO_DATE(order_time, '%d-%m-%Y')`.
+> The dataset is from an assessment and is not included in this repo.
+1. Create a MySQL 8.0+ database with `Customer`, `Product` and `Transactions` tables (see `Data_Dictionary.xlsx` for columns).
+2. Load your data, with `order_time` as a DATE (`STR_TO_DATE(order_time, '%d-%m-%Y')` if it is DD-MM-YYYY text).
 3. Run `Set5_Customer_Loyalty_Retention.sql` task by task.
 
 ## 📁 Repository Structure
