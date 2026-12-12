@@ -84,6 +84,7 @@ ORDER BY Yr, Mo;
 ├── Set5_Customer_Loyalty_Retention.sql
 ├── Set5_SQL_Task_Outputs.xlsx
 └── Data_Dictionary.xlsx
+```
 
 ## 👤 About Me
 **Devender** — Aspiring Data Analyst | SQL · Python · Power BI
