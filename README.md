@@ -78,6 +78,8 @@ ORDER BY Yr, Mo;
 2. Load your data, with `order_time` as a DATE (`STR_TO_DATE(order_time, '%d-%m-%Y')` if it is DD-MM-YYYY text).
 3. Run `Set5_Customer_Loyalty_Retention.sql` task by task.
 
+## 📁 Repository Structure
+```text
 ├── README.md
 ├── Set5_Customer_Loyalty_Retention.sql
 ├── Set5_SQL_Task_Outputs.xlsx
